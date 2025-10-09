@@ -1,0 +1,7 @@
+.streamlit/secrets.toml  # Секреты Streamlit, включая API-ключ
+.venv/                   # Виртуальное окружение Python
+venv/                    # Другой вариант виртуального окружения
+__pycache__/             # Кэш Python
+*.pyc                    # Компилированные файлы Python
+.DS_Store                # Файлы macOS
+check_models.py          # Временный файл, который мы можем удалить (или вы уже удалили)
